@@ -6,6 +6,11 @@ I write music for film, television and advertising. As a PhD candidate at the Io
 
 [Website](https://chatzigiannakis.pages.dev) · [Film music](https://www.thefilmcomposer.co.uk) · [Spotify](https://open.spotify.com/artist/54itcujYsKq6wnYzyHW0bx) · [Bandcamp](https://dimitrichatzigiannakis.bandcamp.com) · [Instagram](https://www.instagram.com/dimitri.chatzigiannakis/) · [LinkedIn](https://www.linkedin.com/in/dimitrichatzigiannakis/) · [ResearchGate](https://www.researchgate.net/profile/Dimitri-Chatzigiannakis)
 
+### Apps to play with
+
+- [MusicFunTechSia](https://chatzigiannakis.pages.dev/apps/musicfuntechsia?lang=en), eleven small musical builds with sound and light for the classroom, in English and Greek
+- [Aiora](https://chatzigiannakis.pages.dev/apps/aiora), a line of swinging coloured balls that you play as an instrument
+
 ### Sound, light and Arduino
 
 - [THREA 2020](https://www.academia.edu/66876192/THREA_2020_Arduino_Art_Music_Repository_Open_Source_Creativity_and_Interactive_Sound_Art_Installation), an Arduino art-music repository and interactive sound art installation
